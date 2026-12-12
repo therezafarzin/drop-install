@@ -1,0 +1,390 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00B791F371E80F6847E67E63 /* DropInstallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 924E8FD479D138A880C5C240 /* DropInstallApp.swift */; };
+		32A834DD25BA7094C763C58E /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 365EE5F57C9EC6F73D94BE96 /* Components.swift */; };
+		45C28E57D8C3E050F9F500DA /* InstallFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE19406F7D59A9C1B2D372DA /* InstallFlowView.swift */; };
+		4DCD1BC5D16E59C9217D30C7 /* ListViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22111835E1CD2ABDBE626A8 /* ListViews.swift */; };
+		678704E5213439DCFAD3AC3D /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069CDDBA9CF90561FC7AAED3 /* ReviewView.swift */; };
+		6B0B867028B4B5B3AD535F53 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DDF475D8086DDE47AAD2C3B /* AppState.swift */; };
+		7CAE23665A103DB8FDC459B2 /* DropInstallCore in Frameworks */ = {isa = PBXBuildFile; productRef = CB7CB223369C6FF90B273EAA /* DropInstallCore */; };
+		8B1FC00A108CA2DA8C35354F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D05381A5C2D1CCB93D86443F /* Assets.xcassets */; };
+		CA956BDC3F9FAE5DAA9F1E8F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C4B5D2630BAB648DE2F7A5 /* RootView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00569ACD5D34F3AE3BA3019D /* DropInstall.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DropInstall.entitlements; sourceTree = "<group>"; };
+		04C4B5D2630BAB648DE2F7A5 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		069CDDBA9CF90561FC7AAED3 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		365EE5F57C9EC6F73D94BE96 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		39531C2CEAE1550F6B466ED9 /* DropInstall.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DropInstall.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5DDF475D8086DDE47AAD2C3B /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		852DCCB8DC4586A85E222C74 /* DropInstall */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DropInstall; path = .; sourceTree = SOURCE_ROOT; };
+		924E8FD479D138A880C5C240 /* DropInstallApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropInstallApp.swift; sourceTree = "<group>"; };
+		B22111835E1CD2ABDBE626A8 /* ListViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViews.swift; sourceTree = "<group>"; };
+		D05381A5C2D1CCB93D86443F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EE19406F7D59A9C1B2D372DA /* InstallFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallFlowView.swift; sourceTree = "<group>"; };
+		F41F21F204338049E38DAE6E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1C9A0ADE5C8E18D54700610A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7CAE23665A103DB8FDC459B2 /* DropInstallCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		15D9A3C058C6DE477D8D3CBC /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				852DCCB8DC4586A85E222C74 /* DropInstall */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		6C029E27CFE1989980BF4E81 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D05381A5C2D1CCB93D86443F /* Assets.xcassets */,
+				00569ACD5D34F3AE3BA3019D /* DropInstall.entitlements */,
+				F41F21F204338049E38DAE6E /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6EA6B1058B3F9E54D63DD9FB = {
+			isa = PBXGroup;
+			children = (
+				DBB1855709CA0B8547AD1336 /* App */,
+				15D9A3C058C6DE477D8D3CBC /* Packages */,
+				FE04672B867DA103E251EBFE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A7CC5A4AB9CCEC21D6B18D67 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				365EE5F57C9EC6F73D94BE96 /* Components.swift */,
+				EE19406F7D59A9C1B2D372DA /* InstallFlowView.swift */,
+				B22111835E1CD2ABDBE626A8 /* ListViews.swift */,
+				069CDDBA9CF90561FC7AAED3 /* ReviewView.swift */,
+				04C4B5D2630BAB648DE2F7A5 /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DBB1855709CA0B8547AD1336 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5DDF475D8086DDE47AAD2C3B /* AppState.swift */,
+				924E8FD479D138A880C5C240 /* DropInstallApp.swift */,
+				6C029E27CFE1989980BF4E81 /* Resources */,
+				A7CC5A4AB9CCEC21D6B18D67 /* Views */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FE04672B867DA103E251EBFE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				39531C2CEAE1550F6B466ED9 /* DropInstall.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3BB434C2328CEB23A984C5BA /* DropInstall */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F47ED5151C55CC4103B56701 /* Build configuration list for PBXNativeTarget "DropInstall" */;
+			buildPhases = (
+				82C98F7ED869060339AB0232 /* Sources */,
+				13C0ECBD72C67E94E3FEF4B1 /* Resources */,
+				1C9A0ADE5C8E18D54700610A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DropInstall;
+			packageProductDependencies = (
+				CB7CB223369C6FF90B273EAA /* DropInstallCore */,
+			);
+			productName = DropInstall;
+			productReference = 39531C2CEAE1550F6B466ED9 /* DropInstall.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E816E8F1AEBD4E2F0583705B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 048503D46F182167C706D915 /* Build configuration list for PBXProject "DropInstall" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6EA6B1058B3F9E54D63DD9FB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				50F96E183E4F9E14F15E7D27 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE04672B867DA103E251EBFE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3BB434C2328CEB23A984C5BA /* DropInstall */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		13C0ECBD72C67E94E3FEF4B1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B1FC00A108CA2DA8C35354F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		82C98F7ED869060339AB0232 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B0B867028B4B5B3AD535F53 /* AppState.swift in Sources */,
+				32A834DD25BA7094C763C58E /* Components.swift in Sources */,
+				00B791F371E80F6847E67E63 /* DropInstallApp.swift in Sources */,
+				45C28E57D8C3E050F9F500DA /* InstallFlowView.swift in Sources */,
+				4DCD1BC5D16E59C9217D30C7 /* ListViews.swift in Sources */,
+				678704E5213439DCFAD3AC3D /* ReviewView.swift in Sources */,
+				CA956BDC3F9FAE5DAA9F1E8F /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		05E899D3A251A7DCA838417A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6A6829D99E2E5FA1C74C36F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Resources/DropInstall.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.dropinstall.DropInstall;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A4E42145981C0C1E3E54612C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F889979529C2CD2D0E4132B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Resources/DropInstall.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = app.dropinstall.DropInstall;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		048503D46F182167C706D915 /* Build configuration list for PBXProject "DropInstall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05E899D3A251A7DCA838417A /* Debug */,
+				A4E42145981C0C1E3E54612C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F47ED5151C55CC4103B56701 /* Build configuration list for PBXNativeTarget "DropInstall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A6829D99E2E5FA1C74C36F1 /* Debug */,
+				F889979529C2CD2D0E4132B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		50F96E183E4F9E14F15E7D27 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CB7CB223369C6FF90B273EAA /* DropInstallCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DropInstallCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E816E8F1AEBD4E2F0583705B /* Project object */;
+}

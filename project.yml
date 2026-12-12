@@ -1,0 +1,46 @@
+name: DropInstall
+options:
+  bundleIdPrefix: app.dropinstall
+  deploymentTarget:
+    macOS: "15.0"
+packages:
+  DropInstallCore:
+    path: .
+targets:
+  DropInstall:
+    type: application
+    platform: macOS
+    sources: [App]
+    dependencies:
+      - package: DropInstallCore
+    info:
+      path: App/Resources/Info.plist
+      properties:
+        CFBundleName: DropInstall
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        LSApplicationCategoryType: public.app-category.utilities
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Installable item
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [public.item, public.folder]
+    entitlements:
+      path: App/Resources/DropInstall.entitlements
+      properties: {}          # intentionally NOT sandboxed: installing apps needs process execution and /Applications access
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.dropinstall.DropInstall
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: YES
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: minimal
+        MACOSX_DEPLOYMENT_TARGET: "15.0"
+      configs:
+        Release:
+          ARCHS: "arm64 x86_64"
+          ONLY_ACTIVE_ARCH: NO
+schemes:
+  DropInstall:
+    build: { targets: { DropInstall: all } }
+    test: { targets: [] }
